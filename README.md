@@ -6,13 +6,15 @@ with zero real images and zero manual labeling.
 
 ![Demo](docs/sample_outputs/synth6d_pose_demo.gif)
 
+**Dataset:** [synth6d-ycb-pose-dataset on Kaggle](https://www.kaggle.com/datasets/dushyant0811/synth6d-ycb-pose-dataset) (2000 scenes, BOP format)
+
 ---
 
 ## What This Demonstrates
 
 - End-to-end synthetic data pipeline: generation, annotation, validation, downstream evaluation
 - Domain randomization for sim-to-real transfer: lighting, textures, materials, camera
-- BOP format compliance verified with bop_toolkit
+- BOP-format output validated with a custom checker (rotation matrices, camera intrinsics, image integrity)
 - 6DoF pose estimation evaluation (ADD/ADD-S) using CosyPose on synth6d renders
 
 **Stack:** BlenderProc · Blender Cycles · YCB benchmark objects · Poly Haven PBR textures · CosyPose
