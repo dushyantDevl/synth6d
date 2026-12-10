@@ -26,7 +26,7 @@ with zero real images and zero manual labeling.
 Each scene produces 5 synchronized outputs:
 RGB render, surface normals, depth map, instance segmentation and class segmentation.
 
-Objects are placed using Blender's rigid body physics simulation — they fall and
+Objects are placed using Blender's rigid body physics simulation, they fall and
 settle naturally, creating realistic occlusion and pose variety without manual placement.
 Every scene independently randomizes lighting, wall/floor/table textures, object
 material properties and camera position.
@@ -38,7 +38,7 @@ material properties and camera position.
 ## Results
 
 2000 fully annotated synthetic scenes generated with zero manual labeling, evaluated
-downstream with a pretrained pose estimator on real BOP format output.
+downstream with a pretrained pose estimator on BOP format output.
 
 | Output | Details |
 |--------|---------|
@@ -74,7 +74,7 @@ is a natural next step.
 
 ### ADD Score Results
 
-CosyPose evaluated zero-shot (no fine-tuning on synth6d) — the following
+CosyPose evaluated zero-shot (no fine-tuning on synth6d), the following
 tests whether this pipeline's output is close enough to real training
 distributions to be usable out of the box.
 
@@ -140,7 +140,7 @@ blenderproc run src/generate_dataset.py
 Edit `configs/scene_config.yaml` to change number of scenes, objects, render quality
 and all other parameters. Keep `num_scenes: 3-5` for local testing.
 
-For large runs (1000+ scenes) use Kaggle T4 GPU — see Kaggle Setup below.
+For large runs (1000+ scenes) use Kaggle T4 GPU: see Kaggle Setup below.
 
 ### 5. Visualize output
 ```bash
